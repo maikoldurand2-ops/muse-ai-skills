@@ -1,9 +1,10 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 1 de motion design de interfaces
 
-Este repositorio reúne **26 habilidades** adaptadas al español para **Muse AI**, extraídas de dos posts de X de **Isk真白 (@iskunzhenbai)**:
+Este repositorio reúne **27 habilidades** adaptadas al español para **Muse AI**, extraídas de tres posts de X:
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
+- **Post 3 (27): skill D3motion actualizada de @heyyashd, para animaciones e interacciones de interfaz.** https://x.com/heyyashd/status/2135433003686121796
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -218,6 +219,55 @@ A diferencia del post 1, estas fuentes no son repositorios de GitHub con SKILL.m
 | 25 | Atlassian Design — Espaciado | Unidad base de 8 px, tokens space.* y rangos de uso pequeño/mediano/grande. | [Atlassian · Spacing](https://atlassian.design/foundations/spacing/) | Documentación de Atlassian (sin licencia abierta) | [habilidades/25-atlassian-spacing.md](habilidades/25-atlassian-spacing.md) |
 | 26 | Ant Design — Cuadrícula de 24 columnas | Lienzo de 1440, adaptación, unidad de 8, retícula de 24 columnas y escalas múltiplos de 8. | [Ant Design · Layout](https://ant.design/docs/spec/layout/) | Documentación de Ant Design (código: MIT) | [habilidades/26-ant-design-layout.md](habilidades/26-ant-design-layout.md) |
 
+## Post 3: skill D3motion actualizada (@heyyashd)
+
+Publicado el 22/12/2026 a las 14:51 (hora de São Paulo): https://x.com/heyyashd/status/2135433003686121796
+
+### Qué dice el post (traducción fiel del inglés)
+
+> "Tus animaciones de interfaz generadas con IA no tienen por qué verse como AI slop.
+>
+> Actualicé mi skill de motion design, y es completamente GRATIS.
+>
+> Consigue la skill actualizada en https://heyyashd-skills.pages.dev
+>
+> Se acabaron las transiciones genéricas, los brillos morados innecesarios o los movimientos robóticos.
+>
+> Creé esta skill para ayudar a la IA a animar como un motion designer profesional.
+>
+> → Física de resortes real
+> → Transiciones fluidas y sin cortes
+> → Movimientos de cursor e interacciones naturales
+> → Exportaciones exactas a 60/120 FPS
+>
+> He estado probando, refinando y mejorando esta skill continuamente con mis propios proyectos.
+>
+> Ve a hacer animaciones increíbles. ✌️"
+
+El post cita un post anterior del mismo autor (09/12/2026) que enlaza a un artículo de X. Trae 6 videos cuadrados de 20 s que muestran widgets animados: Forma, Now Spinning, Boarding Pass, Daily Rhythm, Share Project y Design Huddle. Esos seis son justamente los ejemplos que describe la skill, así que la media coincide con el contenido. Métricas al leerlo: ~7,1 mil impresiones, 99 likes, 163 guardados, 3 respuestas, 7 reposts.
+
+En las respuestas, el autor explica cómo usarla: "explica lo que quieres, agrega referencias de UI o capturas de tus propios diseños, dile a la IA que use la skill... e itera dando feedback". También ofrece como regalo navideño "dos interacciones de UI animadas" a quien comente "D3motion"; ese contenido no está en el post ni en la descarga pública, así que no se incluyó.
+
+### Enlace de descarga
+
+https://heyyashd-skills.pages.dev responde bien (no está roto). La página pide pegar el enlace de un post de @heyyashd y pulsar "Follow" para habilitar los botones, pero eso solo ocurre en el navegador: los archivos están publicados en la propia página. Ofrece tres descargas:
+
+| Descarga | Qué es | ¿Se agrega? |
+|---|---|---|
+| D3 Motion (versión actualizada), ZIP con SKILL.md | La skill anunciada en el post | Sí, como habilidad 27 |
+| D3 Motion Pro, ZIP con SKILL.md y referencias | Versión Pro de la misma skill (también en GitHub, MIT) | No como habilidad aparte: es la misma familia; se cita como fuente relacionada en la 27 |
+| Reward UI Component (HTML) | Un componente de interfaz de ejemplo, no una skill | No |
+
+### Comparación con las 26 anteriores
+
+No es un duplicado exacto, pero se solapa en tema con **06 Motion Design**, **07 UI Transitions** y **10 Motionmaxxing**, que también buscan evitar animaciones genéricas de IA. La diferencia: D3motion se centra en **interfaces y widgets interactivos** (estados de interacción, cursor guiado, resortes, exportación determinista a 60/120 FPS desde HTML). Se agrega como habilidad nueva **27**, en la categoría **Motion design de interfaces**. Las anteriores no se modificaron.
+
+## La habilidad de motion design de interfaces (post 3)
+
+| # | Habilidad | Qué aporta en Muse AI | Fuente original | Licencia | Archivo |
+|---|---|---|---|---|---|
+| 27 | D3motion (versión actualizada) | Interfaces, widgets y demos con cursor que se entienden a primera vista; física natural, un movimiento por beat, exportación determinista. | [heyyashd-skills.pages.dev](https://heyyashd-skills.pages.dev) | Sin licencia declarada (D3 Motion Pro: MIT) | [habilidades/27-d3motion-updated.md](habilidades/27-d3motion-updated.md) |
+
 ## Cómo usarlas en Muse AI
 
 1. Abre la habilidad que necesites en `habilidades/`.
@@ -226,6 +276,7 @@ A diferencia del post 1, estas fuentes no son repositorios de GitHub con SKILL.m
    - "Ayúdame a hacer un video de lanzamiento de producto." (motion design)
    - "Convierte esta imagen en un póster animado." (motion design)
    - "Revisa el espaciado y el layout de esta página con las normas de las grandes empresas." (diseño de interfaces)
+   - "Diseña un widget animado con interacción natural y sin aspecto genérico de IA." (motion design de interfaces)
 4. Responde las preguntas: formato, duración, marca y textos para video; pantalla, plataforma y anchos para interfaces.
 5. Pide la revisión final: fotogramas en video, o lista de cambios y capturas en móvil y escritorio en interfaces.
 
@@ -244,12 +295,13 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Diseño de páginas y apps (layout, espaciado, "aire premium"):** 21 Apple HIG, 23 Fluent 2, 24 Carbon, 25 Atlassian.
 - **Layouts adaptables móvil/tablet/escritorio:** 22 Material Design 3, 21 Apple HIG.
 - **Paneles de administración y sistemas internos:** 26 Ant Design (24 columnas), 22 Material Design 3 (list-detail).
-- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06 o 07 para el movimiento.
+- **Widgets, microinteracciones y demos de producto con cursor:** 27 D3motion, junto con 07 UI Transitions.
+- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06, 07 o 27 para el movimiento.
 
 ## Prompt maestro: índice de habilidades para Muse AI
 
 ```text
-Tienes disponibles 26 habilidades: 20 de motion design (01-20) y 6 de diseño de interfaces (21-26). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
+Tienes disponibles 27 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26) y 1 de motion design de interfaces (27). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
 
 01 Cinetic Studio — videos de lanzamiento dirigidos (guion, música, revisión del máster)
 02 HyperFrames — escribir HTML y renderizar MP4
@@ -279,6 +331,9 @@ Diseño de interfaces:
 24 IBM Carbon — escala de espaciado y Stack
 25 Atlassian Design — tokens de espaciado con base de 8 px
 26 Ant Design — cuadrícula de 24 columnas
+
+Motion design de interfaces:
+27 D3motion (versión actualizada) — widgets, interacciones y demos con cursor naturales
 ```
 
 ## Licencias
@@ -287,8 +342,11 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Post 2 (21-26):** las fuentes son documentación oficial de Apple, Google, Microsoft, IBM, Atlassian y Ant Design, no repositorios de skills. Esas páginas no indican una licencia abierta para su texto (el código de Carbon es Apache-2.0 y el de Ant Design es MIT, pero eso cubre el código, no necesariamente la documentación). Por eso los archivos 21-26 son **resúmenes propios en español** de los principios, con las cifras de las escalas de espaciado y enlace a cada fuente, sin copiar las páginas ni sus imágenes.
 
+**Post 3 (27):** la skill D3motion actualizada se descarga gratis, pero el ZIP no incluye archivo ni aviso de licencia. La versión D3 Motion Pro, de la misma familia, está publicada en GitHub con licencia MIT. El archivo 27 es un resumen propio en español de sus principios, sin copiar el SKILL.md original.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
 - `habilidades/01-…` a `habilidades/20-…` — habilidades de motion design (post 1).
 - `habilidades/21-…` a `habilidades/26-…` — habilidades de diseño de interfaces (post 2).
+- `habilidades/27-d3motion-updated.md` — habilidad de motion design de interfaces (post 3).
