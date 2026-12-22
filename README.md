@@ -1,13 +1,20 @@
-# 20 habilidades de motion design para Muse AI
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces
 
-Extraídas del post de X de **Isk真白 (@iskunzhenbai)**, publicado el 22/12/2026 a las 05:31 (hora de São Paulo):
-https://x.com/iskunzhenbai/status/2135292004678697401
+Este repositorio reúne **26 habilidades** adaptadas al español para **Muse AI**, extraídas de dos posts de X de **Isk真白 (@iskunzhenbai)**:
+
+- **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
+- **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
+
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
 
 > Repositorio: https://github.com/maikoldurand2-ops/muse-ai-skills
 
-## Qué dice el post (traducción fiel del chino)
+## Post 1: 20 habilidades de motion design
+
+Publicado el 22/12/2026 a las 05:31 (hora de São Paulo).
+
+### Qué dice el post (traducción fiel del chino)
 
 > "Muse hace motion design como con trampa: ¡las 20 habilidades de motion design, todas instaladas! 🎓
 >
@@ -85,7 +92,7 @@ El autor respondió en el hilo que el video del post "está hecho con skills sac
 > 
 > 做动效的兄弟赶紧装上，建议先收藏！🔥以后你的 Muse，动效封神🚀
 
-## ⚠️ Diferencia entre el texto y el video
+## ⚠️ Post 1: diferencia entre el texto y el video
 
 La lista numerada del **texto** (con los 20 enlaces a GitHub) y la cuadrícula final del **video** no coinciden del todo:
 
@@ -114,7 +121,7 @@ La lista numerada del **texto** (con los 20 enlaces a GitHub) y la cuadrícula f
 
 Esta carpeta sigue la **lista del texto**, porque es la única que trae enlaces verificables a los repositorios. "Remotion Create", "Remotion Render", "Remotion Captions", "Remotion Elements" y "HyperFrames CLI" son sub-skills de los repos 2 y 3 y quedan cubiertas. Los nombres del video sin enlace (Okapi List Video, Video Replica, Algorithmic Art, Seedance Director, Kling Prompter, HappyHorse, Storyboard, Model Selector, Animated Film, Muse Video Skill, Video Prompt) no tienen fuente en el post, así que no se extrajeron.
 
-## Las 20 habilidades
+## Las 20 habilidades de motion design (post 1)
 
 | # | Habilidad | Qué aporta en Muse AI | Repositorio original | Licencia | Archivo |
 |---|---|---|---|---|---|
@@ -139,15 +146,88 @@ Esta carpeta sigue la **lista del texto**, porque es la única que trae enlaces 
 | 19 | Blender Skills | Flujo 3D en Blender: modelado, animación, cámara, render y control de calidad (28 skills). | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | MIT License | [habilidades/19-blender-skills.md](habilidades/19-blender-skills.md) |
 | 20 | Claude Remotion | Motion graphics profesional en Remotion con 10 reglas obligatorias y verificación de fotogramas. | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | MIT License | [habilidades/20-claude-remotion.md](habilidades/20-claude-remotion.md) |
 
+## Post 2: 6 normas de diseño de interfaces de grandes empresas
+
+Publicado el 22/12/2026 a las 07:10 (hora de São Paulo): https://x.com/iskunzhenbai/status/2135316918789902608
+
+### Qué dice el post (traducción fiel del chino)
+
+> "El buen gusto de las grandes empresas tiene manual: dale a Muse estas 6 normas de diseño, que incluyen Apple, Google y otras 🎓
+>
+> Antes, cuando le pedía a Muse hacer una página, siempre pasaba lo mismo:
+>
+> maquetaba a ojo, sin ningún aire premium 😱
+>
+> Después de darle estas 6 normas es así:
+>
+> normas de espaciado → estándares de espacio en blanco → aire premium de gran empresa ✨💥 ¡Es la primera vez que veo que el gusto se puede copiar de un manual, de verdad me sorprendió!
+>
+> Los puntos más útiles: [lista de 6 con enlaces a la documentación oficial]
+>
+> ¡Hermanos que hacen frontend, guárdenlo ya! 🔥 En adelante, tu Muse será un maestro del gusto 🚀"
+
+Métricas al leerlo: ~18,2 mil impresiones, 139 likes, 213 guardados, 11 respuestas, 9 reposts. No es un hilo. En las respuestas, un usuario pregunta si la guía de Apple se convierte en prompt o se le da el PDF entero; el autor no lo aclara en lo que se pudo leer.
+
+### Texto original completo (chino, enlaces expandidos)
+
+> 大厂审美有说明书，Muse 喂这6家设计规范包含了Apple、Google等等🎓
+> 
+> 以前让 Muse 做页面总是：
+> 
+> 靠感觉排版，毫无高级感😱
+> 
+> 喂上这 6 家规范之后是这样的：
+> 
+> 间距规范 → 留白标准 → 大厂高级感✨💥 第一次看到审美能抄作业，真的惊了！
+> 
+> 装上后最实用的几个点：
+> 
+> 1、Apple：人机界面设计指南！
+> https://developer.apple.com/design/human-interface-guidelines/layout
+> 2、Google Material Design：自适应页面布局！
+> https://m3.material.io/foundations/layout/canonical-examples/overview
+> 3、Microsoft Fluent 2：4px 间距体系！
+> https://fluent2.microsoft.design/layout
+> 4、IBM Carbon：组件间距标准！
+> https://carbondesignsystem.com/building-blocks/foundations/spacing/overview
+> 5、Atlassian Design：项目间距管理规范！
+> https://atlassian.design/foundations/spacing/
+> 6、Ant Design：24 栏栅格布局系统！
+> https://ant.design/docs/spec/layout/
+> 
+> 做前端的兄弟赶紧收藏！🔥 以后你的 Muse，审美封神🚀
+
+### Texto y video del post 2
+
+El video (18 s) muestra una demo de interfaz etiquetada con las mismas 6 empresas: "Apple / Safe area", "Google / Adaptive layout", "Microsoft / 4 px grid", "IBM / Spacing scale", "Atlassian / Space tokens" y "Ant Design / 24 columns". **No hay diferencias** entre la lista del texto y el video.
+
+### Comparación con las 20 anteriores
+
+Ninguna de las 6 repite una habilidad existente. Las más cercanas son 06 Motion Design y 07 UI Transitions, pero tratan de **movimiento** (timing, easing, transiciones), mientras que estas 6 tratan de **layout estático**: espaciado, espacio en blanco, áreas seguras y cuadrículas. Se numeran a continuación como 21-26, en la categoría **Diseño de interfaces**.
+
+A diferencia del post 1, estas fuentes no son repositorios de GitHub con SKILL.md, sino **páginas de documentación oficial** de cada sistema de diseño.
+
+## Las 6 habilidades de diseño de interfaces (post 2)
+
+| # | Habilidad | Qué aporta en Muse AI | Fuente original | Licencia | Archivo |
+|---|---|---|---|---|---|
+| 21 | Apple HIG — Layout | Jerarquía, alineación, agrupación, safe areas y adaptación a tamaños y texto grande. | [Apple HIG · Layout](https://developer.apple.com/design/human-interface-guidelines/layout) | Documentación de Apple (sin licencia abierta) | [habilidades/21-apple-hig-layout.md](habilidades/21-apple-hig-layout.md) |
+| 22 | Google Material Design 3 — Layouts canónicos | Layouts adaptables feed, list-detail y supporting pane por breakpoint. | [Material 3 · Canonical layouts](https://m3.material.io/foundations/layout/canonical-examples/overview) | Documentación de Google (sin licencia abierta) | [habilidades/22-material-design-layout.md](habilidades/22-material-design-layout.md) |
+| 23 | Microsoft Fluent 2 — Espaciado de 4 px | Escala de espaciado con base 4 px, cuadrícula y áreas táctiles mínimas. | [Fluent 2 · Layout](https://fluent2.microsoft.design/layout) | Documentación de Microsoft (sin licencia abierta) | [habilidades/23-fluent-2-layout.md](habilidades/23-fluent-2-layout.md) |
+| 24 | IBM Carbon — Espaciado | Escala de 13 tokens (2-160 px), Stack, relaciones y jerarquía por espacio. | [Carbon · Spacing](https://carbondesignsystem.com/building-blocks/foundations/spacing/overview) | Documentación de IBM (código de Carbon: Apache-2.0) | [habilidades/24-carbon-spacing.md](habilidades/24-carbon-spacing.md) |
+| 25 | Atlassian Design — Espaciado | Unidad base de 8 px, tokens space.* y rangos de uso pequeño/mediano/grande. | [Atlassian · Spacing](https://atlassian.design/foundations/spacing/) | Documentación de Atlassian (sin licencia abierta) | [habilidades/25-atlassian-spacing.md](habilidades/25-atlassian-spacing.md) |
+| 26 | Ant Design — Cuadrícula de 24 columnas | Lienzo de 1440, adaptación, unidad de 8, retícula de 24 columnas y escalas múltiplos de 8. | [Ant Design · Layout](https://ant.design/docs/spec/layout/) | Documentación de Ant Design (código: MIT) | [habilidades/26-ant-design-layout.md](habilidades/26-ant-design-layout.md) |
+
 ## Cómo usarlas en Muse AI
 
 1. Abre la habilidad que necesites en `habilidades/`.
 2. Copia el **bloque de activación** y pégalo en Muse AI (o adjunta el archivo .md si Muse AI acepta adjuntos).
-3. Escribe tu pedido, por ejemplo los dos del post:
-   - "Ayúdame a hacer un video de lanzamiento de producto."
-   - "Convierte esta imagen en un póster animado."
-4. Responde las preguntas de formato, duración, marca y textos.
-5. Pide la revisión de fotogramas antes de aceptar el video final.
+3. Escribe tu pedido, por ejemplo:
+   - "Ayúdame a hacer un video de lanzamiento de producto." (motion design)
+   - "Convierte esta imagen en un póster animado." (motion design)
+   - "Revisa el espaciado y el layout de esta página con las normas de las grandes empresas." (diseño de interfaces)
+4. Responde las preguntas: formato, duración, marca y textos para video; pantalla, plataforma y anchos para interfaces.
+5. Pide la revisión final: fotogramas en video, o lista de cambios y capturas en móvil y escritorio en interfaces.
 
 Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se puede pegar ahí el bloque de activación para no repetirlo en cada chat. No verifiqué qué formato exacto de skills admite Muse AI.
 
@@ -161,11 +241,15 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Editar footage existente:** 05 FFmpeg Skill.
 - **Animación de interfaces web:** 04 GSAP Skills, 07 UI Transitions.
 - **3D:** 19 Blender Skills. **Pixel art:** 09 PixelFX. **Datos y gráficos:** 18 Motion Skills.
+- **Diseño de páginas y apps (layout, espaciado, "aire premium"):** 21 Apple HIG, 23 Fluent 2, 24 Carbon, 25 Atlassian.
+- **Layouts adaptables móvil/tablet/escritorio:** 22 Material Design 3, 21 Apple HIG.
+- **Paneles de administración y sistemas internos:** 26 Ant Design (24 columnas), 22 Material Design 3 (list-detail).
+- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06 o 07 para el movimiento.
 
 ## Prompt maestro: índice de habilidades para Muse AI
 
 ```text
-Tienes disponibles 20 habilidades de motion design. Cuando te pida un video o animación, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar. Revisa fotogramas del resultado antes de darlo por terminado. Respóndeme en español.
+Tienes disponibles 26 habilidades: 20 de motion design (01-20) y 6 de diseño de interfaces (21-26). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
 
 01 Cinetic Studio — videos de lanzamiento dirigidos (guion, música, revisión del máster)
 02 HyperFrames — escribir HTML y renderizar MP4
@@ -187,13 +271,24 @@ Tienes disponibles 20 habilidades de motion design. Cuando te pida un video o an
 18 Motion Skills — infografías, gráficos, lower thirds, b-roll
 19 Blender Skills — animación 3D en Blender
 20 Claude Remotion — motion graphics profesional en Remotion
+
+Diseño de interfaces:
+21 Apple HIG Layout — jerarquía, safe areas y adaptación
+22 Google Material Design 3 — layouts canónicos adaptables
+23 Microsoft Fluent 2 — espaciado con base de 4 px
+24 IBM Carbon — escala de espaciado y Stack
+25 Atlassian Design — tokens de espaciado con base de 8 px
+26 Ant Design — cuadrícula de 24 columnas
 ```
 
 ## Licencias
 
-La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything2explainer (15)** figuran con licencia "Other", y **remotion-dev/skills (03)** no declara licencia. Estos archivos son resúmenes y adaptaciones en español con enlace y crédito al original, no copias de su código. Si el repositorio de GitHub va a ser público, conviene revisar esas cuatro licencias antes.
+La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything2explainer (15)** figuran con licencia "Other", y **remotion-dev/skills (03)** no declara licencia. Estos archivos son resúmenes y adaptaciones en español con enlace y crédito al original, no copias de su código. Este repositorio es público; esas cuatro licencias conviene tenerlas presentes.
+
+**Post 2 (21-26):** las fuentes son documentación oficial de Apple, Google, Microsoft, IBM, Atlassian y Ant Design, no repositorios de skills. Esas páginas no indican una licencia abierta para su texto (el código de Carbon es Apache-2.0 y el de Ant Design es MIT, pero eso cubre el código, no necesariamente la documentación). Por eso los archivos 21-26 son **resúmenes propios en español** de los principios, con las cifras de las escalas de espaciado y enlace a cada fuente, sin copiar las páginas ni sus imágenes.
 
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
-- `habilidades/01-…` a `habilidades/20-…` — una habilidad por archivo.
+- `habilidades/01-…` a `habilidades/20-…` — habilidades de motion design (post 1).
+- `habilidades/21-…` a `habilidades/26-…` — habilidades de diseño de interfaces (post 2).
