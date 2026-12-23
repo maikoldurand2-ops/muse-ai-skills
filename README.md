@@ -1,10 +1,11 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 1 de motion design de interfaces
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 2 de motion design de interfaces
 
-Este repositorio reúne **27 habilidades** adaptadas al español para **Muse AI**, extraídas de tres posts de X:
+Este repositorio reúne **28 habilidades** adaptadas al español para **Muse AI**, extraídas de cuatro posts de X:
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
 - **Post 3 (27): skill D3motion actualizada de @heyyashd, para animaciones e interacciones de interfaz.** https://x.com/heyyashd/status/2135433003686121796
+- **Post 4 (28): diseño y microinteracciones de la app financiera mintday, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135068718527119649
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -268,6 +269,33 @@ No es un duplicado exacto, pero se solapa en tema con **06 Motion Design**, **07
 |---|---|---|---|---|---|
 | 27 | D3motion (versión actualizada) | Interfaces, widgets y demos con cursor que se entienden a primera vista; física natural, un movimiento por beat, exportación determinista. | [heyyashd-skills.pages.dev](https://heyyashd-skills.pages.dev) | Sin licencia declarada (D3 Motion Pro: MIT) | [habilidades/27-d3motion-updated.md](habilidades/27-d3motion-updated.md) |
 
+## Post 4: diseño y microinteracciones de la app mintday (@UxDamini_)
+
+Publicado el 21/12/2026 a las 14:43 (hora de São Paulo): https://x.com/UxDamini_/status/2135068718527119649
+
+### Qué dice el post (traducción fiel del inglés)
+
+> "Solo mira la calidad del diseño y la animación. Hay una razón por la que nuestros clientes nos pagan miles de dólares."
+
+El post trae un solo video cuadrado de 30 s (1440 x 1440) con una app móvil de finanzas personales llamada **mintday**, mostrada en dos teléfonos lado a lado. No enlaza repositorio, archivo ni lista de habilidades, y las respuestas de la autora en el hilo no describen el proceso. Por eso la habilidad 28 es un **análisis propio** del diseño y las animaciones del video, no una skill publicada por la autora. Métricas al leerlo: ~190,6 mil impresiones, 1.586 likes, 1.684 guardados, 70 respuestas, 87 reposts.
+
+### Qué se observa en el video
+
+- Sistema visual claro: fondo casi blanco, tarjetas pastel (verde, azul claro, durazno, crema) con esquinas muy redondeadas, cifras grandes en negrita e iconos 3D suaves (billetera, café, cámara).
+- Gráfico de gastos por día: al recorrer los días cambian la barra seleccionada, el importe, el porcentaje y el icono 3D.
+- La tarjeta de una compra o del fondo de ahorro crece hasta convertirse en el encabezado de la pantalla de detalle, conservando color, icono y texto; la pantalla anterior queda detrás, atenuada.
+- Transferencia a un fondo: el importe y el saldo cuentan hacia arriba, una moneda animada viaja, la barra de progreso avanza y el botón pasa de "Confirm transfer" a "✓ Transfer complete". En el plan mensual, una barra segmentada se llena por segmentos.
+
+### Comparación con las 27 anteriores
+
+No es un duplicado. Se relaciona con **27 D3motion** (criterio de movimiento en interfaces), **07 UI Transitions** (transiciones de interfaz) y **21-22** (layout en iOS y Android). La diferencia: la 28 parte de **un caso concreto de app** y reúne su sistema visual pastel con cuatro microinteracciones (scrubbing de gráficos, bottom sheet con profundidad, transición hero de tarjeta a detalle y confirmación con contadores y barras segmentadas). Se agrega como habilidad nueva **28**, en la categoría **Motion design de interfaces**. Las anteriores no se modificaron.
+
+## La habilidad de motion design de interfaces (post 4)
+
+| # | Habilidad | Qué aporta en Muse AI | Fuente original | Licencia | Archivo |
+|---|---|---|---|---|---|
+| 28 | Mintday UI: microinteracciones | Sistema visual pastel de la app mintday y 4 microinteracciones: scrubbing de gráficos de barras, bottom sheet con profundidad, transición hero de tarjeta a detalle y confirmación con contadores rodantes y barras segmentadas. | [Post de @UxDamini_](https://x.com/UxDamini_/status/2135068718527119649) | Sin licencia declarada (análisis propio del video) | [habilidades/28-mintday-ui-microinteracciones.md](habilidades/28-mintday-ui-microinteracciones.md) |
+
 ## Cómo usarlas en Muse AI
 
 1. Abre la habilidad que necesites en `habilidades/`.
@@ -296,12 +324,13 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Layouts adaptables móvil/tablet/escritorio:** 22 Material Design 3, 21 Apple HIG.
 - **Paneles de administración y sistemas internos:** 26 Ant Design (24 columnas), 22 Material Design 3 (list-detail).
 - **Widgets, microinteracciones y demos de producto con cursor:** 27 D3motion, junto con 07 UI Transitions.
-- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06, 07 o 27 para el movimiento.
+- **Microinteracciones de apps móviles (gráficos interactivos, hojas, transición de tarjeta a detalle, confirmaciones):** 28 Mintday UI, junto con 27 D3motion y 21 o 22 para el layout.
+- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06, 07, 27 o 28 para el movimiento.
 
 ## Prompt maestro: índice de habilidades para Muse AI
 
 ```text
-Tienes disponibles 27 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26) y 1 de motion design de interfaces (27). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
+Tienes disponibles 28 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26) y 2 de motion design de interfaces (27-28). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
 
 01 Cinetic Studio — videos de lanzamiento dirigidos (guion, música, revisión del máster)
 02 HyperFrames — escribir HTML y renderizar MP4
@@ -334,6 +363,7 @@ Diseño de interfaces:
 
 Motion design de interfaces:
 27 D3motion (versión actualizada) — widgets, interacciones y demos con cursor naturales
+28 Mintday UI — sistema visual pastel y microinteracciones de app financiera (scrubbing, bottom sheet, hero, confirmaciones)
 ```
 
 ## Licencias
@@ -344,9 +374,12 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Post 3 (27):** la skill D3motion actualizada se descarga gratis, pero el ZIP no incluye archivo ni aviso de licencia. La versión D3 Motion Pro, de la misma familia, está publicada en GitHub con licencia MIT. El archivo 27 es un resumen propio en español de sus principios, sin copiar el SKILL.md original.
 
+**Post 4 (28):** el video de @UxDamini_ no declara licencia y el diseño de la app mintday pertenece a su autora. El archivo 28 es un análisis propio en español del diseño y las animaciones del video, con enlace al post; el video no se incluye en el repositorio.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
 - `habilidades/01-…` a `habilidades/20-…` — habilidades de motion design (post 1).
 - `habilidades/21-…` a `habilidades/26-…` — habilidades de diseño de interfaces (post 2).
 - `habilidades/27-d3motion-updated.md` — habilidad de motion design de interfaces (post 3).
+- `habilidades/28-mintday-ui-microinteracciones.md` — habilidad de motion design de interfaces (post 4).
