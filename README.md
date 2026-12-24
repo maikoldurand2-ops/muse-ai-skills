@@ -1,6 +1,6 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI + 3 de shaders, flujo de diseño y referencias SaaS
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI + 3 de shaders, flujo de diseño y referencias SaaS + 1 de 3D interactivo para webs
 
-Este repositorio reúne **72 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X, 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69) y 3 del post de @0xjackkk (70-72: dos guías basadas en repositorios MIT de GitHub y un flujo de trabajo).
+Este repositorio reúne **86 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X, 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69), 3 del post de @0xjackkk (70-72: dos guías basadas en repositorios MIT de GitHub y un flujo de trabajo), 13 agregadas después en otros trabajos (73-82 Astryx, el sistema de diseño de Meta, y 83-85 Liquid Glass UI) y 1 del post de @yapaydunyaIar (86: 3D interactivo para webs).
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
@@ -10,6 +10,7 @@ Este repositorio reúne **72 habilidades** adaptadas al español para **Muse AI*
 - **Repositorios de GitHub (30-61):** páginas web y aplicaciones (30-42), Google Sheets y Excel (43-51) y Google Apps Script (52-61). Verificados el 24/12/2026.
 - **Post 6 (62-69): 8 repositorios de botones y micro-interacciones UI de @edgrows.** https://x.com/edgrows/status/2135805600533491938
 - **Post 7 (70-72): 8 sitios de referencias, componentes y shaders para webs SaaS de @0xjackkk.** https://x.com/0xjackkk/status/2135705301579899037
+- **Post 8 (86): 10 repositorios de motion design con IA de @yapaydunyaIar (en turco).** https://x.com/yapaydunyaIar/status/2135819984945520879
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -410,7 +411,7 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Recrear un video o estilo de referencia:** 16 Popost, 08 Reanimate.
 - **Editar footage existente:** 05 FFmpeg Skill.
 - **Animación de interfaces web:** 04 GSAP Skills, 07 UI Transitions.
-- **3D:** 19 Blender Skills. **Pixel art:** 09 PixelFX. **Datos y gráficos:** 18 Motion Skills.
+- **Objeto 3D interactivo dentro de una web o web app (producto que gira, visor GLB):** 86 Hero 3D interactivo. **3D para video:** 19 Blender Skills. **Pixel art:** 09 PixelFX. **Datos y gráficos:** 18 Motion Skills.
 - **Diseño de páginas y apps (layout, espaciado, "aire premium"):** 21 Apple HIG, 23 Fluent 2, 24 Carbon, 25 Atlassian.
 - **Layouts adaptables móvil/tablet/escritorio:** 22 Material Design 3, 21 Apple HIG.
 - **Paneles de administración y sistemas internos:** 26 Ant Design (24 columnas), 22 Material Design 3 (list-detail).
@@ -546,6 +547,33 @@ Agregadas el 24/12/2026 a partir del post de @0xjackkk publicado el 23/12/2026 a
 
 **Cómo se combinan:** 72 ordena el trabajo (una sola referencia → sistema de diseño → componentes con 37, 62-69 o 71 → un solo shader con 70 al final). 71 complementa a 37 y 62-69 sin reemplazarlas.
 
+## 3D interactivo para sitios web (86)
+
+Agregada el 24/12/2026 a partir del post de @yapaydunyaIar publicado el 23/12/2026 a las 16:29 (hora de São Paulo): https://x.com/yapaydunyaIar/status/2135819984945520879
+
+> "Estos 10 repositorios de GitHub convierten a Opus 5.6 en un estudio de diseño motion de alto nivel. Deberías dárselos a tu agente: 1. lanzamientos cinematográficos de producto · 2. edición de video con IA · 3. videos explicativos virales de YouTube · 4. 99 estilos de cine listos para usar · 5. anuncios cinematográficos de producto · 6. reels animados desde cero · 7. convertir videos de referencia en animaciones editables · 8. animar imágenes estáticas · 9. películas cinematográficas con narración de voz · 10. un kit completo de diseño motion 3D" (traducción del turco). El post trae un video de 15 s. Métricas al leerlo: ~18,8 mil impresiones, 141 likes, 218 guardados, 14 reposts, 3 respuestas.
+
+**Enlaces truncados:** las 10 URLs del post están cortadas con "…" (por ejemplo `github.com/Leonxlnx/cinet…`), así que tal como aparecen dan 404. Se resolvieron revisando los repositorios de cada autor en GitHub y comparando con la descripción en turco. El video solo muestra tres etiquetas (`01 / cinetic`, `02 / video-shotcraft`, `03 / lemo-opuscar`), en un orden distinto al del texto; se siguió la lista del texto.
+
+**Verificación y duplicados (24/12/2026):** de los 10 repositorios, **5 ya estaban** en el repositorio desde el post 1: `Leonxlnx/cinetic` (**01**), `heygen-com/hyperframes` (**02**), `doorlessai/explainer-video` (**13**), `Vincentwei1021/video-shotcraft` (**11**) y `artemnovitckii/claude-animation-skills` (**17**). Los **5 nuevos** (`lemomo-ai/lemo-opuscar`, `nexu-io/openmotion`, `alchaincyf/huashu-art-motion`, `Moh4696/cinematic-skill` y `gmidave/ai-motion-studio`) son herramientas de **producción de video**. Como Maiko pidió guardar solo lo útil para crear aplicativos y sitios web, de ellos solo se aprovechó la parte web de `gmidave/ai-motion-studio` (escenas 3D interactivas en el navegador con Three.js y model-viewer), que no estaba cubierta por 01-85.
+
+| # | Repositorio del post | Qué es | ¿Ya estaba? | ¿Web/apps o solo video? | Decisión |
+|---|---|---|---|---|---|
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Videos de lanzamiento cinematográficos desde código | Sí, **01** | Video | Omitido: duplicado |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Editor de video con IA; HTML a MP4 | Sí, **02** | Video (las composiciones son HTML, pero el fin es el MP4) | Omitido: duplicado |
+| 3 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | Explicativos al estilo de canales virales de YouTube | Sí, **13** | Video | Omitido: duplicado |
+| 4 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 99 estilos de cine hechos en código | Nuevo | Video. Documentación bajo CC BY-NC 4.0 (el uso comercial de los documentos más allá de hacer tus propias películas requiere licencia) | Omitido: solo video |
+| 5 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Promos de producto cinematográficas con Remotion | Sí, **11** | Video | Omitido: duplicado |
+| 6 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 16 estilos de animación para reels | Sí, **17** | Video | Omitido: duplicado |
+| 7 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Recrea videos de referencia como animaciones editables en HTML y exporta MP4 | Nuevo | Video (alternativa a CapCut) | Omitido: solo video; se solapa con 02 y 08 |
+| 8 | [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Animación artística: estilos de pintura que se mueven | Nuevo | Video | Omitido: solo video |
+| 9 | [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) | Documentales cinematográficos narrados, dibujados en Python (Skia) | Nuevo | Video | Omitido: solo video |
+| 10 | [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | Kit de 38 herramientas de motion, 3D, CAD, voz y audio | Nuevo | Mayormente video; incluye Three.js y model-viewer para web | **Guardado como 86**, solo la parte web 3D interactiva |
+
+| # | Habilidad | Fuente | Estrellas (24/12/2026) | Licencia | Stack | Apps Script (HTML puro) | Archivo |
+|---|---|---|---|---|---|---|---|
+| 86 | Hero 3D interactivo para webs con Three.js y model-viewer | [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) (skill `3d-and-cad` y plantilla `templates/threejs`) | 539 | MIT (GitHub la marca "Other" por el aviso de copyright) | Three.js, `<model-viewer>`, HTML/JS sin build | Sí, cargando desde CDN y con imagen de respaldo | [habilidades/86-hero-3d-interactivo-web.md](habilidades/86-hero-3d-interactivo-web.md) |
+
 ## Licencias
 
 La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything2explainer (15)** figuran con licencia "Other", y **remotion-dev/skills (03)** no declara licencia. Estos archivos son resúmenes y adaptaciones en español con enlace y crédito al original, no copias de su código. Este repositorio es público; esas cuatro licencias conviene tenerlas presentes.
@@ -564,6 +592,8 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Shaders, flujo de diseño y referencias SaaS (70-72):** `scrolltide/shaders-skill` (70) y `scrolltide/components-skill` (71) son MIT. Las bibliotecas de pago `scrolltide.co/shaders` y `scrolltide.co/components` no se usan: su política del 22/12/2026 prohíbe copiar o imitar con IA sus diseños pagos. Las galerías `recordmee.com`, `inspora.design` y `cta.gallery` se citan solo como enlaces de inspiración. Los archivos 70-72 son guías propias en español con código de ejemplo propio.
 
+**3D interactivo para sitios web (86):** `gmidave/ai-motion-studio` es MIT. Las herramientas que ese kit recomienda instalar tienen licencias propias, algunas restringidas (LYGIA, gaussian-splatting de Inria, Hunyuan3D-2, Fish Speech, Remotion); la habilidad 86 usa solo Three.js (MIT) y model-viewer (Apache-2.0). `lemomo-ai/lemo-opuscar`, omitido, tiene el código en MIT pero la documentación en CC BY-NC 4.0. El archivo 86 es una guía propia en español con código de ejemplo propio.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
@@ -577,3 +607,4 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 - `habilidades/52-…` a `habilidades/61-…` — Google Apps Script: arquitectura profesional y web apps (repositorios de GitHub).
 - `habilidades/62-…` a `habilidades/69-…` — botones y micro-interacciones UI (post 6 de @edgrows).
 - `habilidades/70-…` a `habilidades/72-…` — shaders, flujo de diseño y referencias SaaS (post 7 de @0xjackkk).
+- `habilidades/86-hero-3d-interactivo-web.md` — 3D interactivo para sitios web (post 8 de @yapaydunyaIar).
