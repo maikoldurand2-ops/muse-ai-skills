@@ -1,6 +1,6 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI
 
-Este repositorio reúne **61 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X y 32 resumidas de repositorios públicos de GitHub.
+Este repositorio reúne **69 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X y 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69).
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
@@ -8,6 +8,7 @@ Este repositorio reúne **61 habilidades** adaptadas al español para **Muse AI*
 - **Post 4 (28): diseño y microinteracciones de la app financiera mintday, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135068718527119649
 - **Post 5 (29): app dental y microinteracciones clínicas de reservas y seguimiento, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135593313197863301
 - **Repositorios de GitHub (30-61):** páginas web y aplicaciones (30-42), Google Sheets y Excel (43-51) y Google Apps Script (52-61). Verificados el 24/12/2026.
+- **Post 6 (62-69): 8 repositorios de botones y micro-interacciones UI de @edgrows.** https://x.com/edgrows/status/2135805600533491938
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -505,6 +506,29 @@ Google Apps Script: arquitectura profesional y web apps:
 61 Kashlo: web app de finanzas personales con Sheets — Ejemplo pequeño de web app privada de finanzas con Sheets; 0 estrellas
 ```
 
+## Botones y micro-interacciones UI (62-69)
+
+Agregadas el 24/12/2026 a partir del post de @edgrows publicado el 23/12/2026 a las 15:31 (hora de São Paulo): https://x.com/edgrows/status/2135805600533491938
+
+> "Every button in the video comes from one of these 8 repos (save now, use later) 👇" (traducción: "Cada botón del video sale de uno de estos 8 repositorios (guarda ahora, usa después)"). El post trae un video de 12 s y la lista de los 8 repositorios. Métricas al leerlo: ~6,3 mil impresiones, 173 likes, 149 guardados, 29 reposts, 2 respuestas.
+
+Son guías propias en español para Muse AI, con atribución, patrones, parámetros de timing y easing, recetas de código propio y un bloque de activación. No se copian archivos de los repositorios originales. Ninguno de los 8 repositorios estaba ya en las habilidades 01-61; se relacionan con **07 UI Transitions**, **28 Mintday UI**, **29 App dental**, **37 shadcn/ui** y **40 Emil Kowalski Skills**, que tratan movimiento o componentes de interfaz de forma más general.
+
+| # | Habilidad | Estrellas (24/12/2026) | Licencia | Stack | Apps Script (HTML puro) | React / Tailwind | Archivo |
+|---|---|---|---|---|---|---|---|
+| 62 | Magic UI: botones animados | 24.480 | MIT | React + Next.js + Tailwind + Motion (registro shadcn) | No directo; efectos recreables en CSS | Sí | [habilidades/62-magicui-botones-animados.md](habilidades/62-magicui-botones-animados.md) |
+| 63 | Hover.css: efectos hover | 29.414 | Doble licencia: MIT solo uso personal/open source; comercial de pago | CSS puro (Sass/LESS) | Sí técnicamente; en proyectos comerciales exige licencia de pago (mejor CSS propio inspirado) | Sí, con la misma condición de licencia | [habilidades/63-hover-css-efectos-hover.md](habilidades/63-hover-css-efectos-hover.md) |
+| 64 | Interior: micro-interacciones tras el clic | 1.307 | MIT | React + TypeScript + Motion (copiar archivos) | No directo; sus principios sí aplican | Sí | [habilidades/64-interior-microinteracciones-react.md](habilidades/64-interior-microinteracciones-react.md) |
+| 65 | Uiverse Galaxy: botones CSS | 15.743 | MIT | HTML + CSS (algunos en Tailwind) | Sí (los de CSS puro) | Sí | [habilidades/65-uiverse-galaxy-botones-css.md](habilidades/65-uiverse-galaxy-botones-css.md) |
+| 66 | Animate UI: botones animados | 5.550 | MIT + Commons Clause | React/Vue + Tailwind + Motion (shadcn, Radix, Base UI) | No directo; ideas recreables en JS/CSS | Sí | [habilidades/66-animate-ui-botones-animados.md](habilidades/66-animate-ui-botones-animados.md) |
+| 67 | Codrops Magnetic Buttons | 487 | MIT | HTML + CSS + JavaScript + GSAP | Casi: reescribir en JS plano (incluye receta) | Sí | [habilidades/67-codrops-magnetic-buttons.md](habilidades/67-codrops-magnetic-buttons.md) |
+| 68 | React Awesome Button: botones 3D | 1.346 | MIT | React ≥ 18 + SCSS/CSS | No directo; efecto 3D recreable en CSS | Sí | [habilidades/68-react-awesome-button-3d.md](habilidades/68-react-awesome-button-3d.md) |
+| 69 | SmoothUI: botones suaves | 1.165 | MIT | React + Next.js + Tailwind + shadcn + Motion | No directo; patrones recreables en JS/CSS | Sí | [habilidades/69-smoothui-botones-microinteracciones.md](habilidades/69-smoothui-botones-microinteracciones.md) |
+
+Nota sobre el enlace 5 del post: `animate-ui/animate-ui` redirige al repositorio canónico `imskyleen/animate-ui`.
+
+**Para Google Apps Script y HTML puro:** los más directos son **65 Uiverse Galaxy** (CSS puro) y **67 Magnetic Buttons** (JavaScript, adaptándolo). **63 Hover.css** es CSS puro, pero su licencia limita el uso comercial. Los otros cinco son de React; las habilidades incluyen recetas propias en CSS/JS para llevar sus efectos a `HtmlService`.
+
 ## Licencias
 
 La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything2explainer (15)** figuran con licencia "Other", y **remotion-dev/skills (03)** no declara licencia. Estos archivos son resúmenes y adaptaciones en español con enlace y crédito al original, no copias de su código. Este repositorio es público; esas cuatro licencias conviene tenerlas presentes.
@@ -519,6 +543,8 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Repositorios de GitHub (30-61):** cada archivo indica la licencia exacta de su fuente. **vercel-labs/agent-skills (38)** no tiene archivo de licencia en el repositorio; su README dice "MIT", pero no hay texto de licencia publicado, así que se trata como sin licencia declarada. **anthropics/skills** no tiene licencia en la raíz; las carpetas `skills/frontend-design` (34) y `skills/xlsx` (43) incluyen su propio LICENSE.txt Apache-2.0. La colección **awesome-design-md (35)** es MIT, pero los sistemas visuales que describe pertenecen a cada marca. Todos los archivos 30-61 son resúmenes propios en español con enlace a la fuente.
 
+**Botones y micro-interacciones UI (62-69):** seis fuentes son MIT. **Hover.css (63)** tiene doble licencia: MIT solo para uso personal/open source desde la v2.2.0, y licencia comercial de pago para uso comercial. **Animate UI (66)** es MIT + Commons Clause: se permite usar en apps y webs, pero no vender ni redistribuir los componentes. Los archivos 62-69 son guías propias en español y no incluyen código de esas fuentes.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
@@ -530,3 +556,4 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 - `habilidades/30-…` a `habilidades/42-…` — páginas web y aplicaciones: diseño, sistemas y calidad (repositorios de GitHub).
 - `habilidades/43-…` a `habilidades/51-…` — Google Sheets y Excel: planillas, dashboards y automatización (repositorios de GitHub).
 - `habilidades/52-…` a `habilidades/61-…` — Google Apps Script: arquitectura profesional y web apps (repositorios de GitHub).
+- `habilidades/62-…` a `habilidades/69-…` — botones y micro-interacciones UI (post 6 de @edgrows).
