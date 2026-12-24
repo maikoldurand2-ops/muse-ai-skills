@@ -1,12 +1,13 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script
 
-Este repositorio reúne **29 habilidades** adaptadas al español para **Muse AI**, extraídas de cinco posts de X:
+Este repositorio reúne **61 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X y 32 resumidas de repositorios públicos de GitHub.
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
 - **Post 3 (27): skill D3motion actualizada de @heyyashd, para animaciones e interacciones de interfaz.** https://x.com/heyyashd/status/2135433003686121796
 - **Post 4 (28): diseño y microinteracciones de la app financiera mintday, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135068718527119649
 - **Post 5 (29): app dental y microinteracciones clínicas de reservas y seguimiento, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135593313197863301
+- **Repositorios de GitHub (30-61):** páginas web y aplicaciones (30-42), Google Sheets y Excel (43-51) y Google Apps Script (52-61). Verificados el 24/12/2026.
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -327,6 +328,63 @@ No es un duplicado. Se relaciona con **28 Mintday UI** (otra app de la misma aut
 |---|---|---|---|---|---|
 | 29 | App dental: microinteracciones clínicas | Sistema visual claro de una app dental y 6 pantallas y flujos: home, mapa dental circular con scrubbing, visor de radiografías con lupa, calendario con expansión de la cita, reagendado con confirmación y mensajes con el equipo. | [Post de @UxDamini_](https://x.com/UxDamini_/status/2135593313197863301) | Sin licencia declarada (análisis propio del video) | [habilidades/29-dental-app-ui-microinteracciones.md](habilidades/29-dental-app-ui-microinteracciones.md) |
 
+## Páginas web y aplicaciones: diseño, sistemas y calidad (30-42)
+
+Agregadas el 24/12/2026 a partir de repositorios públicos de GitHub verificados ese día. Son resúmenes propios en español para Muse AI, no copias de los README ni de los archivos de skill originales.
+
+| # | Habilidad | Encaje | Fuente | Estrellas (24/12/2026) | Licencia |
+|---|---|---|---|---|---|
+| 30 | [UI UX Pro Max](habilidades/30-ui-ux-pro-max.md) | Definir estilo, paleta, tipografía y sistema de diseño según el tipo de producto. | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 169.105 | MIT |
+| 31 | [Taste Skill (dirección artística para webs)](habilidades/31-taste-skill.md) | Dirección artística para webs, portafolios y dashboards, con revisión en navegador. | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 133.097 | MIT |
+| 32 | [Impeccable](habilidades/32-impeccable.md) | Evitar diseño genérico de IA; revisar con critique y audit. Compatible con Muse y Antigravity. | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 130.379 | Apache-2.0 |
+| 33 | [Hallmark](habilidades/33-hallmark.md) | Páginas enfocadas en la acción principal, 50 temas y revisión en navegador real. | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 72.454 | MIT |
+| 34 | [Anthropic Frontend Design](habilidades/34-anthropic-frontend-design.md) | Criterio visual propio y señales típicas de página generada por IA que conviene evitar. | [anthropics/skills/tree/main/skills/frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 211.493 (el repositorio anthropics/skills) | Apache-2.0 (en la carpeta de la skill) |
+| 35 | [Awesome DESIGN.md](habilidades/35-awesome-design-md.md) | Referencias de sistemas visuales de marcas conocidas en formato DESIGN.md. | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 145.462 | MIT |
+| 36 | [Google DESIGN.md (formato)](habilidades/36-google-design-md.md) | Formato estándar de DESIGN.md para agentes: tokens y decisiones de diseño. | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | 30.217 | Apache-2.0 |
+| 37 | [shadcn/ui](habilidades/37-shadcn-ui.md) | Componentes React + Tailwind accesibles que se copian al proyecto. | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131.477 | MIT |
+| 38 | [Vercel Agent Skills (web-design-guidelines y react-best-practices)](habilidades/38-vercel-agent-skills.md) | Revisión de buenas prácticas web y reglas de rendimiento para React y Next.js. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 36.313 | Sin licencia declarada en el repositorio |
+| 39 | [Modern Web Guidance](habilidades/39-modern-web-guidance.md) | Buenas prácticas web modernas y compatibilidad entre navegadores. | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | 31.487 | Apache-2.0 |
+| 40 | [Emil Kowalski Skills](habilidades/40-emil-kowalski-skills.md) | Criterios de ingeniería de interfaces y pulido de animaciones. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 67.828 | MIT |
+| 41 | [Jakub Krehel Skills](habilidades/41-jakub-krehel-skills.md) | Revisión de accesibilidad, layout, tipografía, color y movimiento. | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 14.565 | MIT |
+| 42 | [Stitch Skills](habilidades/42-stitch-skills.md) | Diseño de pantallas con Google Stitch (requiere MCP de Stitch y clave de API). | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 18.885 | Apache-2.0 |
+
+## Google Sheets y Excel: planillas, dashboards y automatización (43-51)
+
+Algunas de estas fuentes son servidores MCP o herramientas de línea de comandos, no skills en sí. En esos casos el archivo resume para qué sirven, qué requieren y cómo pedirle el trabajo a Muse AI con seguridad (copias, confirmaciones y verificación).
+
+| # | Habilidad | Encaje | Fuente | Estrellas (24/12/2026) | Licencia |
+|---|---|---|---|---|---|
+| 43 | [Anthropic XLSX](habilidades/43-anthropic-xlsx.md) | Fórmulas reales, recálculo, cero errores y supuestos documentados en Excel. | [anthropics/skills/tree/main/skills/xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) | 211.493 (el repositorio anthropics/skills) | Apache-2.0 (en la carpeta de la skill) |
+| 44 | [Excel MCP Server (haris-musa)](habilidades/44-excel-mcp-server.md) | Crear y editar Excel sin Excel instalado: gráficos, tablas dinámicas, fórmulas. | [haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) | 4.437 | MIT |
+| 45 | [ExcelMcp (sbroenne): automatizar Microsoft Excel real](habilidades/45-mcp-server-excel.md) | Automatizar Microsoft Excel real en Windows: Power Query, DAX, VBA. | [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) | 1.003 | MIT |
+| 46 | [MCP Google Sheets](habilidades/46-mcp-google-sheets.md) | Leer y escribir Google Sheets y Drive desde un agente con MCP. | [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) | 1.030 | MIT |
+| 47 | [Google Workspace MCP](habilidades/47-google-workspace-mcp.md) | Control de Sheets, Docs, Slides, Forms, Drive, Gmail y Calendar. | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | 3.690 | MIT |
+| 48 | [Anthropic Knowledge Work Plugins](habilidades/48-anthropic-knowledge-work-plugins.md) | Finanzas, datos y pymes: estados financieros, conciliaciones, dashboards, flujo de caja. | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 38.577 | Apache-2.0 |
+| 49 | [Huashu Excel](habilidades/49-huashu-excel.md) | Limpieza, conciliación y trazabilidad de planillas. | [alchaincyf/huashu-excel](https://github.com/alchaincyf/huashu-excel) | 501 | MIT |
+| 50 | [Spreadsheet Auditor](habilidades/50-spreadsheet-auditor.md) | Auditoría de solo lectura de errores de fórmula, referencias y totales. | [petehottelet/spreadsheet-auditor](https://github.com/petehottelet/spreadsheet-auditor) | 14 | MIT |
+| 51 | [Univer Skills](habilidades/51-univer-skill.md) | Construir con Univer y revisar cambios en hojas antes de aplicarlos. | [dream-num/skills](https://github.com/dream-num/skills) | 84 | Apache-2.0 |
+
+## Google Apps Script: arquitectura profesional y web apps (52-61)
+
+| # | Habilidad | Encaje | Fuente | Estrellas (24/12/2026) | Licencia |
+|---|---|---|---|---|---|
+| 52 | [clasp (Command Line Apps Script Projects)](habilidades/52-clasp.md) | Desarrollo local y control de versiones en GitHub para Apps Script. | [google/clasp](https://github.com/google/clasp) | 5.946 | Apache-2.0 |
+| 53 | [Google Apps Script Samples](habilidades/53-apps-script-samples.md) | Ejemplos oficiales de interfaces, Sheets, soluciones y triggers. | [googleworkspace/apps-script-samples](https://github.com/googleworkspace/apps-script-samples) | 5.286 | Apache-2.0 |
+| 54 | [Someday: reservas tipo Calendly en Apps Script](habilidades/54-someday-apps-script-reservas.md) | App real de reservas tipo Calendly en Apps Script con React y Vite. | [rbbydotdev/someday](https://github.com/rbbydotdev/someday) | 1.072 | MIT |
+| 55 | [React Google Apps Script](habilidades/55-react-google-apps-script.md) | Plantilla React + TypeScript + Vite + Tailwind para Apps Script. | [enuchi/React-Google-Apps-Script](https://github.com/enuchi/React-Google-Apps-Script) | 1.534 | MIT |
+| 56 | [Apps Script Starter (Digital Inspiration)](habilidades/56-apps-script-starter.md) | Kit con módulos ES, lint, pruebas, Vite y clasp. | [labnol/apps-script-starter](https://github.com/labnol/apps-script-starter) | 1.256 | MIT |
+| 57 | [GAS Visual Skills Kit](habilidades/57-gas-visual-skills-kit.md) | Ideas visuales: 32 maquetas de apps y 107 componentes. Maquetas estáticas con datos ficticios; 1 estrella. | [kalpeshattarde/google-apps-script-skills](https://github.com/kalpeshattarde/google-apps-script-skills) | 1 | MIT |
+| 58 | [GAS Best Practices](habilidades/58-gas-best-practices.md) | Errores reales de producción y patrones seguros: cuotas, bloqueos, caché. | [kpcrmv4/gas-best-practices](https://github.com/kpcrmv4/gas-best-practices) | 12 | MIT |
+| 59 | [ASIDE (Apps Script in IDE)](habilidades/59-google-aside.md) | Desarrollo de Apps Script con TypeScript, formato, lint y pruebas. | [google/aside](https://github.com/google/aside) | 449 | Apache-2.0 |
+| 60 | [GAS clasp Starter](habilidades/60-gas-clasp-starter.md) | Plantilla mínima con clasp y TypeScript. | [howdy39/gas-clasp-starter](https://github.com/howdy39/gas-clasp-starter) | 258 | MIT |
+| 61 | [Kashlo: web app de finanzas personales con Sheets](habilidades/61-kashlo-gas-finanzas.md) | Ejemplo pequeño de web app privada de finanzas con Sheets; 0 estrellas. | [dk-vasudevan/kashlo](https://github.com/dk-vasudevan/kashlo) | 0 | MIT |
+
+### Casos reales de Apps Script (referencia)
+
+- **Uber:** reemplazó una herramienta externa de administración de Google Workspace por una app propia hecha con AppSheet y Apps Script. Según Google, logró casi 98 % menos costo, redujo más de 95 % el tiempo de resolución de tickets y ahorró de 2 a 24 horas por usuario en la incorporación. [Google Workspace Blog, enero de 2025](https://workspace.google.com/blog/customer-stories/uber-resolves-issues-faster-google-appsheet-and-google-apps-script).
+- **Fairfax County Public Schools:** construyó con Apps Script una interfaz para la API de Jamf que permitió a 170 técnicos de 199 escuelas hacer tareas sobre unos 250.000 dispositivos sin darles acceso a Jamf Pro. Según la descripción de su charla en JNUC 2025, eliminó 954 tickets de soporte en 9 meses. [Charla JNUC 2025](https://www.youtube.com/watch?v=YJpFChe1bQw).
+- **Estudio brasileño (Revista Interface Tecnológica, diciembre de 2026):** caso de un sistema de planificación y control de la producción hecho con Apps Script en una empresa de enxovais infantiles. El costo total hasta septiembre de 2026 fue de R$ 23.962 a R$ 25.490, concentrado en mano de obra; la trazabilidad por etiqueta llegó al 100 % de los ítems. Los autores concluyen que solo un límite estructural de la plataforma justificaría migrar. [Artículo](https://revista.fatectq.edu.br/interfacetecnologica/pt_BR/article/view/2566).
+
 ## Cómo usarlas en Muse AI
 
 1. Abre la habilidad que necesites en `habilidades/`.
@@ -358,11 +416,21 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Microinteracciones de apps móviles (gráficos interactivos, hojas, transición de tarjeta a detalle, confirmaciones):** 28 Mintday UI, junto con 27 D3motion y 21 o 22 para el layout.
 - **Apps de salud, clínicas dentales, reservas médicas y seguimiento de pacientes:** 29 App dental, junto con 28 Mintday UI, 27 D3motion y 21 o 22 para el layout.
 - **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06, 07, 27, 28 o 29 para el movimiento.
+- **Definir el estilo de una web o app (estilo, paleta, tipografía, sistema de diseño):** 30 UI UX Pro Max, 34 Anthropic Frontend Design, 35 Awesome DESIGN.md y 36 Google DESIGN.md.
+- **Evitar que una página parezca hecha por IA / dirección artística:** 31 Taste Skill, 32 Impeccable, 33 Hallmark y 34 Anthropic Frontend Design.
+- **Componentes y código de interfaz:** 37 shadcn/ui, 42 Stitch Skills (si hay acceso a Stitch).
+- **Revisar calidad, accesibilidad, rendimiento y compatibilidad de una web:** 38 Vercel Agent Skills, 39 Modern Web Guidance, 41 Jakub Krehel Skills y 32 Impeccable.
+- **Pulir interacciones y animaciones de interfaz:** 40 Emil Kowalski Skills y 41 Jakub Krehel Skills, junto con 27-29.
+- **Crear o revisar planillas de Excel:** 43 Anthropic XLSX, 44 Excel MCP Server, 49 Huashu Excel y 50 Spreadsheet Auditor; 45 solo con Windows y Excel instalado; 51 para revisar cambios antes de aplicarlos.
+- **Trabajar con Google Sheets y Google Workspace desde un agente:** 46 MCP Google Sheets y 47 Google Workspace MCP.
+- **Administración, finanzas y dashboards para pymes:** 48 Anthropic Knowledge Work Plugins y 61 Kashlo.
+- **Apps Script profesional (estructura, clasp, pruebas, buenas prácticas):** 52 clasp, 56 Apps Script Starter, 59 ASIDE, 60 GAS clasp Starter y 58 GAS Best Practices.
+- **Ejemplos y plantillas de Apps Script:** 53 Apps Script Samples, 54 Someday (reservas), 55 React Google Apps Script y 57 GAS Visual Skills Kit (solo como referencia visual).
 
 ## Prompt maestro: índice de habilidades para Muse AI
 
 ```text
-Tienes disponibles 29 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26) y 3 de motion design de interfaces (27-29). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
+Tienes disponibles 61 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26), 3 de motion design de interfaces (27-29), 13 de páginas web y aplicaciones (30-42), 9 de Google Sheets y Excel (43-51) y 10 de Google Apps Script (52-61). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
 
 01 Cinetic Studio — videos de lanzamiento dirigidos (guion, música, revisión del máster)
 02 HyperFrames — escribir HTML y renderizar MP4
@@ -397,6 +465,44 @@ Motion design de interfaces:
 27 D3motion (versión actualizada) — widgets, interacciones y demos con cursor naturales
 28 Mintday UI — sistema visual pastel y microinteracciones de app financiera (scrubbing, bottom sheet, hero, confirmaciones)
 29 App dental — sistema visual claro y microinteracciones clínicas (mapa dental, lupa de radiografías, calendario, reagendado, mensajes)
+
+Páginas web y aplicaciones: diseño, sistemas y calidad:
+30 UI UX Pro Max — Definir estilo, paleta, tipografía y sistema de diseño según el tipo de producto
+31 Taste Skill (dirección artística para webs) — Dirección artística para webs, portafolios y dashboards, con revisión en navegador
+32 Impeccable — Evitar diseño genérico de IA; revisar con critique y audit. Compatible con Muse y Antigravity
+33 Hallmark — Páginas enfocadas en la acción principal, 50 temas y revisión en navegador real
+34 Anthropic Frontend Design — Criterio visual propio y señales típicas de página generada por IA que conviene evitar
+35 Awesome DESIGN.md — Referencias de sistemas visuales de marcas conocidas en formato DESIGN.md
+36 Google DESIGN.md (formato) — Formato estándar de DESIGN.md para agentes: tokens y decisiones de diseño
+37 shadcn/ui — Componentes React + Tailwind accesibles que se copian al proyecto
+38 Vercel Agent Skills (web-design-guidelines y react-best-practices) — Revisión de buenas prácticas web y reglas de rendimiento para React y Next.js
+39 Modern Web Guidance — Buenas prácticas web modernas y compatibilidad entre navegadores
+40 Emil Kowalski Skills — Criterios de ingeniería de interfaces y pulido de animaciones
+41 Jakub Krehel Skills — Revisión de accesibilidad, layout, tipografía, color y movimiento
+42 Stitch Skills — Diseño de pantallas con Google Stitch (requiere MCP de Stitch y clave de API)
+
+Google Sheets y Excel: planillas, dashboards y automatización:
+43 Anthropic XLSX — Fórmulas reales, recálculo, cero errores y supuestos documentados en Excel
+44 Excel MCP Server (haris-musa) — Crear y editar Excel sin Excel instalado: gráficos, tablas dinámicas, fórmulas
+45 ExcelMcp (sbroenne): automatizar Microsoft Excel real — Automatizar Microsoft Excel real en Windows: Power Query, DAX, VBA
+46 MCP Google Sheets — Leer y escribir Google Sheets y Drive desde un agente con MCP
+47 Google Workspace MCP — Control de Sheets, Docs, Slides, Forms, Drive, Gmail y Calendar
+48 Anthropic Knowledge Work Plugins — Finanzas, datos y pymes: estados financieros, conciliaciones, dashboards, flujo de caja
+49 Huashu Excel — Limpieza, conciliación y trazabilidad de planillas
+50 Spreadsheet Auditor — Auditoría de solo lectura de errores de fórmula, referencias y totales
+51 Univer Skills — Construir con Univer y revisar cambios en hojas antes de aplicarlos
+
+Google Apps Script: arquitectura profesional y web apps:
+52 clasp (Command Line Apps Script Projects) — Desarrollo local y control de versiones en GitHub para Apps Script
+53 Google Apps Script Samples — Ejemplos oficiales de interfaces, Sheets, soluciones y triggers
+54 Someday: reservas tipo Calendly en Apps Script — App real de reservas tipo Calendly en Apps Script con React y Vite
+55 React Google Apps Script — Plantilla React + TypeScript + Vite + Tailwind para Apps Script
+56 Apps Script Starter (Digital Inspiration) — Kit con módulos ES, lint, pruebas, Vite y clasp
+57 GAS Visual Skills Kit — Ideas visuales: 32 maquetas de apps y 107 componentes. Maquetas estáticas con datos ficticios; 1 estrella
+58 GAS Best Practices — Errores reales de producción y patrones seguros: cuotas, bloqueos, caché
+59 ASIDE (Apps Script in IDE) — Desarrollo de Apps Script con TypeScript, formato, lint y pruebas
+60 GAS clasp Starter — Plantilla mínima con clasp y TypeScript
+61 Kashlo: web app de finanzas personales con Sheets — Ejemplo pequeño de web app privada de finanzas con Sheets; 0 estrellas
 ```
 
 ## Licencias
@@ -411,6 +517,8 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Post 5 (29):** el video de la app dental de @UxDamini_ no declara licencia y el diseño de la app pertenece a su autora. El archivo 29 es un análisis propio en español del diseño y las animaciones del video, con enlace al post; el video no se incluye en el repositorio.
 
+**Repositorios de GitHub (30-61):** cada archivo indica la licencia exacta de su fuente. **vercel-labs/agent-skills (38)** no tiene archivo de licencia en el repositorio; su README dice "MIT", pero no hay texto de licencia publicado, así que se trata como sin licencia declarada. **anthropics/skills** no tiene licencia en la raíz; las carpetas `skills/frontend-design` (34) y `skills/xlsx` (43) incluyen su propio LICENSE.txt Apache-2.0. La colección **awesome-design-md (35)** es MIT, pero los sistemas visuales que describe pertenecen a cada marca. Todos los archivos 30-61 son resúmenes propios en español con enlace a la fuente.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
@@ -419,3 +527,6 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 - `habilidades/27-d3motion-updated.md` — habilidad de motion design de interfaces (post 3).
 - `habilidades/28-mintday-ui-microinteracciones.md` — habilidad de motion design de interfaces (post 4).
 - `habilidades/29-dental-app-ui-microinteracciones.md` — habilidad de motion design de interfaces (post 5).
+- `habilidades/30-…` a `habilidades/42-…` — páginas web y aplicaciones: diseño, sistemas y calidad (repositorios de GitHub).
+- `habilidades/43-…` a `habilidades/51-…` — Google Sheets y Excel: planillas, dashboards y automatización (repositorios de GitHub).
+- `habilidades/52-…` a `habilidades/61-…` — Google Apps Script: arquitectura profesional y web apps (repositorios de GitHub).
