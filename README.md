@@ -1,6 +1,6 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI + 3 de shaders, flujo de diseño y referencias SaaS
 
-Este repositorio reúne **69 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X y 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69).
+Este repositorio reúne **72 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X, 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69) y 3 del post de @0xjackkk (70-72: dos guías basadas en repositorios MIT de GitHub y un flujo de trabajo).
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
@@ -9,6 +9,7 @@ Este repositorio reúne **69 habilidades** adaptadas al español para **Muse AI*
 - **Post 5 (29): app dental y microinteracciones clínicas de reservas y seguimiento, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135593313197863301
 - **Repositorios de GitHub (30-61):** páginas web y aplicaciones (30-42), Google Sheets y Excel (43-51) y Google Apps Script (52-61). Verificados el 24/12/2026.
 - **Post 6 (62-69): 8 repositorios de botones y micro-interacciones UI de @edgrows.** https://x.com/edgrows/status/2135805600533491938
+- **Post 7 (70-72): 8 sitios de referencias, componentes y shaders para webs SaaS de @0xjackkk.** https://x.com/0xjackkk/status/2135705301579899037
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -529,6 +530,22 @@ Nota sobre el enlace 5 del post: `animate-ui/animate-ui` redirige al repositorio
 
 **Para Google Apps Script y HTML puro:** los más directos son **65 Uiverse Galaxy** (CSS puro) y **67 Magnetic Buttons** (JavaScript, adaptándolo). **63 Hover.css** es CSS puro, pero su licencia limita el uso comercial. Los otros cinco son de React; las habilidades incluyen recetas propias en CSS/JS para llevar sus efectos a `HtmlService`.
 
+## Shaders, flujo de diseño y referencias SaaS (70-72)
+
+Agregadas el 24/12/2026 a partir del post de @0xjackkk publicado el 23/12/2026 a las 08:53 (hora de São Paulo): https://x.com/0xjackkk/status/2135705301579899037
+
+> "🔥 ¿Quieres que Muse haga una web SaaS de nivel gran empresa? ¡Basta con darle estos 8 sitios web tesoro! Inspiración de diseño, componentes React, fondos shader y micro-interacciones, todo completo. […] Dale referencias visuales reales y la calidad del resultado sube dos niveles 👇" (traducción del chino). El post trae un video de 10 s, 8 sitios y un flujo de 5 pasos con un prompt para Muse. Métricas al leerlo: ~13 mil impresiones, 101 likes, 135 guardados, 10 reposts, 7 respuestas, 1 cita.
+
+**Verificación y duplicados (24/12/2026):** de los 8 sitios, **2 dan error 404** (`3d.site.recordmee.com` y `skill.lounchpad.com`, `DEPLOYMENT_NOT_FOUND` en Vercel; el reemplazo vivo del primero es https://recordmee.com/sections/3d), **1 está repetido** (`ui.shadcn.com` es la habilidad **37** shadcn/ui, así que no se creó habilidad nueva) y **2 son de pago** (`scrolltide.co/components`, US$ 108/año o US$ 239 lifetime, y `scrolltide.co/shaders`; además, la política de copyright/IA de Scrolltide del 22/12/2026 prohíbe copiar o imitar con IA sus diseños pagos). En su lugar se usan las alternativas **gratuitas con licencia MIT** del mismo autor en GitHub: `scrolltide/shaders-skill` y `scrolltide/components-skill`. Las galerías gratuitas que quedan como inspiración son `recordmee.com`, `recordmee.com/sections/3d`, `inspora.design` y `cta.gallery`. Ninguna de las habilidades 70-72 repite contenido de 01-69; no se copiaron shaders, componentes ni prompts de pago.
+
+| # | Habilidad | Fuente | Estrellas (24/12/2026) | Licencia | Stack | Apps Script (HTML puro) | Archivo |
+|---|---|---|---|---|---|---|---|
+| 70 | Scrolltide Shaders Skill: fondos shader para el Hero | [scrolltide/shaders-skill](https://github.com/scrolltide/shaders-skill) | 12 | MIT | React + WebGL2 (un archivo por fondo) | Con WebGL2 en JavaScript puro y respaldo CSS estático | [habilidades/70-scrolltide-shaders-fondo.md](habilidades/70-scrolltide-shaders-fondo.md) |
+| 71 | Scrolltide Components Skill: componentes con física | [scrolltide/components-skill](https://github.com/scrolltide/components-skill) | 11 | MIT | React + Vite (resortes, puntero, canvas, WebGL2, arrastre) | Patrones aplicables en JS/CSS puro | [habilidades/71-scrolltide-components-skill.md](habilidades/71-scrolltide-components-skill.md) |
+| 72 | Flujo de referencias de diseño para webs SaaS | [Post de @0xjackkk](https://x.com/0xjackkk/status/2135705301579899037) + galerías gratuitas | — | Método propio; galerías de terceros solo como inspiración | Cualquiera | Sí | [habilidades/72-flujo-referencias-diseno-saas.md](habilidades/72-flujo-referencias-diseno-saas.md) |
+
+**Cómo se combinan:** 72 ordena el trabajo (una sola referencia → sistema de diseño → componentes con 37, 62-69 o 71 → un solo shader con 70 al final). 71 complementa a 37 y 62-69 sin reemplazarlas.
+
 ## Licencias
 
 La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything2explainer (15)** figuran con licencia "Other", y **remotion-dev/skills (03)** no declara licencia. Estos archivos son resúmenes y adaptaciones en español con enlace y crédito al original, no copias de su código. Este repositorio es público; esas cuatro licencias conviene tenerlas presentes.
@@ -545,6 +562,8 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Botones y micro-interacciones UI (62-69):** seis fuentes son MIT. **Hover.css (63)** tiene doble licencia: MIT solo para uso personal/open source desde la v2.2.0, y licencia comercial de pago para uso comercial. **Animate UI (66)** es MIT + Commons Clause: se permite usar en apps y webs, pero no vender ni redistribuir los componentes. Los archivos 62-69 son guías propias en español y no incluyen código de esas fuentes.
 
+**Shaders, flujo de diseño y referencias SaaS (70-72):** `scrolltide/shaders-skill` (70) y `scrolltide/components-skill` (71) son MIT. Las bibliotecas de pago `scrolltide.co/shaders` y `scrolltide.co/components` no se usan: su política del 22/12/2026 prohíbe copiar o imitar con IA sus diseños pagos. Las galerías `recordmee.com`, `inspora.design` y `cta.gallery` se citan solo como enlaces de inspiración. Los archivos 70-72 son guías propias en español con código de ejemplo propio.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
@@ -557,3 +576,4 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 - `habilidades/43-…` a `habilidades/51-…` — Google Sheets y Excel: planillas, dashboards y automatización (repositorios de GitHub).
 - `habilidades/52-…` a `habilidades/61-…` — Google Apps Script: arquitectura profesional y web apps (repositorios de GitHub).
 - `habilidades/62-…` a `habilidades/69-…` — botones y micro-interacciones UI (post 6 de @edgrows).
+- `habilidades/70-…` a `habilidades/72-…` — shaders, flujo de diseño y referencias SaaS (post 7 de @0xjackkk).
