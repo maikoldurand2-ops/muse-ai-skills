@@ -1,6 +1,6 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI + 3 de shaders, flujo de diseño y referencias SaaS + 1 de 3D interactivo para webs
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces + 13 de páginas web y apps + 9 de Google Sheets y Excel + 10 de Google Apps Script + 8 de botones y micro-interacciones UI + 3 de shaders, flujo de diseño y referencias SaaS + 1 de 3D interactivo para webs + 2 de iconos animados
 
-Este repositorio reúne **86 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X, 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69), 3 del post de @0xjackkk (70-72: dos guías basadas en repositorios MIT de GitHub y un flujo de trabajo), 13 agregadas después en otros trabajos (73-82 Astryx, el sistema de diseño de Meta, y 83-85 Liquid Glass UI) y 1 del post de @yapaydunyaIar (86: 3D interactivo para webs).
+Este repositorio reúne **88 habilidades** adaptadas al español para **Muse AI**: 29 extraídas de cinco posts de X, 40 resumidas de repositorios públicos de GitHub (32 de las secciones 30-61 y 8 del post de @edgrows, 62-69), 3 del post de @0xjackkk (70-72: dos guías basadas en repositorios MIT de GitHub y un flujo de trabajo), 13 agregadas después en otros trabajos (73-82 Astryx, el sistema de diseño de Meta, y 83-85 Liquid Glass UI), 1 del post de @yapaydunyaIar (86: 3D interactivo para webs) y 2 del post de @awe0_io (87-88: iconos animados).
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
@@ -11,6 +11,7 @@ Este repositorio reúne **86 habilidades** adaptadas al español para **Muse AI*
 - **Post 6 (62-69): 8 repositorios de botones y micro-interacciones UI de @edgrows.** https://x.com/edgrows/status/2135805600533491938
 - **Post 7 (70-72): 8 sitios de referencias, componentes y shaders para webs SaaS de @0xjackkk.** https://x.com/0xjackkk/status/2135705301579899037
 - **Post 8 (86): 10 repositorios de motion design con IA de @yapaydunyaIar (en turco).** https://x.com/yapaydunyaIar/status/2135819984945520879
+- **Post 9 (87-88): 8 repositorios de iconos animados de @awe0_io (en chino).** https://x.com/awe0_io/status/2135983423227658336
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -411,6 +412,7 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Recrear un video o estilo de referencia:** 16 Popost, 08 Reanimate.
 - **Editar footage existente:** 05 FFmpeg Skill.
 - **Animación de interfaces web:** 04 GSAP Skills, 07 UI Transitions.
+- **Iconos animados (campana de avisos, like, check de confirmación, menú, carga):** 87 AnimateIcons (React/Next y HTML/JS puro desde CDN) y 88 line-md (SVG animado sin JavaScript, con recetas propias en SVG/CSS para Apps Script).
 - **Objeto 3D interactivo dentro de una web o web app (producto que gira, visor GLB):** 86 Hero 3D interactivo. **3D para video:** 19 Blender Skills. **Pixel art:** 09 PixelFX. **Datos y gráficos:** 18 Motion Skills.
 - **Diseño de páginas y apps (layout, espaciado, "aire premium"):** 21 Apple HIG, 23 Fluent 2, 24 Carbon, 25 Atlassian.
 - **Layouts adaptables móvil/tablet/escritorio:** 22 Material Design 3, 21 Apple HIG.
@@ -574,6 +576,36 @@ Agregada el 24/12/2026 a partir del post de @yapaydunyaIar publicado el 23/12/20
 |---|---|---|---|---|---|---|---|
 | 86 | Hero 3D interactivo para webs con Three.js y model-viewer | [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) (skill `3d-and-cad` y plantilla `templates/threejs`) | 539 | MIT (GitHub la marca "Other" por el aviso de copyright) | Three.js, `<model-viewer>`, HTML/JS sin build | Sí, cargando desde CDN y con imagen de respaldo | [habilidades/86-hero-3d-interactivo-web.md](habilidades/86-hero-3d-interactivo-web.md) |
 
+## Iconos animados (87-88)
+
+Agregadas el 24/12/2026 a partir del post de @awe0_io publicado el 24/12/2026 a las 03:18 (hora de São Paulo): https://x.com/awe0_io/status/2135983423227658336
+
+> "点赞会跳、铃铛会晃，8 个动态图标库 👇 […] 收藏，丢给 AI 用" (traducción: "El like salta, la campana se balancea: 8 librerías de iconos animados 👇 […] Guárdalo y dáselo a la IA"). El post trae un video de 12 s y la lista de los 8 repositorios. Métricas al leerlo: ~13,6 mil impresiones, 232 likes, 205 guardados, 31 reposts, 7 respuestas, 2 citas.
+
+**Comentario útil del hilo:** @ai_haibara8 escribió "铃铛最好只在新消息进来的那一刻晃一下，常驻动画总让人觉得还有一条没读完" (traducción: "La campana debería balancearse solo en el momento en que entra un mensaje nuevo; una animación permanente siempre hace pensar que queda algo sin leer"). Esa regla quedó incluida en las dos habilidades, junto con respetar `prefers-reduced-motion`.
+
+**Verificación y duplicados (24/12/2026):** ninguno de los 8 repositorios estaba en las habilidades 01-86 (hay menciones a Heroicons y Lucide estáticos en Astryx, 74 y 78, pero ninguna colección de iconos animados). Los 8 tienen licencia permisiva (MIT o Apache-2.0) y ninguno está archivado. Como Maiko pidió guardar solo lo que valga la pena, se guardaron **2**: **AnimateIcons**, la única que cubre a la vez React/Next y HTML/JS puro sin build (con versión CDN para Apps Script), y **line-md**, SVG animado sin JavaScript que funciona en cualquier stack. Las demás se omitieron por redundancia o por no encajar con sus stacks.
+
+| # | Repositorio del post | ⭐ (24/12/2026) | Licencia | Último commit (hora de São Paulo) | Stack / formato | Iconos | Decisión |
+|---|---|---:|---|---|---|---|---|
+| 1 | [pqoqubbw/icons](https://github.com/pqoqubbw/icons) (Lucide animated) | 8.425 | MIT. El README permite uso personal y comercial de los componentes, pero prohíbe redistribuir o revender tutoriales y demos | 14/12/2026, 15:57 | React + TypeScript + Motion; registro shadcn; se copia cada icono | ~469 | Omitido: solo React y se solapa con AnimateIcons, que ya anima iconos de la familia Lucide y además funciona en HTML puro |
+| 2 | [itshover/itshover](https://github.com/itshover/itshover) | 2.764 | Apache-2.0 (archivo `LICENSE`; el `package.json` dice "MIT") | 20/12/2026, 12:47 | React + Motion; registro shadcn | ~263 (el README dice "260+") | Omitido: solo React y redundante con AnimateIcons |
+| 3 | [Avijit07x/animateicons](https://github.com/Avijit07x/animateicons) | 1.599 | MIT; formas basadas en Lucide (ISC) y Hugeicons (MIT), con avisos de terceros | 03/12/2026, 11:54 | React, Vue, Angular y JavaScript puro / web components; CDN sin build; CLI, shadcn y MCP | ~1.500 (999 Lucide + 501 Huge) | **Guardado como 87** |
+| 4 | [Aniket-508/heroicons-animated](https://github.com/Aniket-508/heroicons-animated) | 217 | MIT para los 316 iconos gratuitos; existe una versión **Pro de pago** (licencia única, 2.740 iconos) que no se debe usar sin comprarla | 24/12/2026, 08:55 | React, Vue, Svelte, Solid, Angular y otros; `core` (JS puro) y `static` (SVG + CSS) | 316 gratis | Omitido: menos iconos que AnimateIcons, menor adopción y modelo freemium; su parte SVG/CSS queda cubierta por line-md y las recetas propias |
+| 5 | [jis3r/icons](https://github.com/jis3r/icons) (Moving Icons) | 477 | MIT | 02/11/2026, 13:09 | **Solo Svelte 5** | ~555 | Omitido: exclusivo de Svelte, que Maiko no usa |
+| 6 | [basmilius/meteocons](https://github.com/basmilius/meteocons) | 1.717 | MIT | 12/04/2026, 16:52 | SVG animado (SMIL), SVG estático y Lottie; CDN propio | 475+ en 4 estilos | Omitido por ahora: solo iconos del clima; útil si algún proyecto necesita clima, y se puede añadir después |
+| 7 | [cyberalien/line-md](https://github.com/cyberalien/line-md) | 387 | MIT | 03/03/2026, 04:14 | SVG animado sin JavaScript (animación SVG o CSS), Iconify | 1.218 | **Guardado como 88** |
+| 8 | [useAnimations/react-useanimations](https://github.com/useAnimations/react-useanimations) | 1.311 | MIT; atribución apreciada pero no obligatoria | 16/12/2026, 07:20 | Solo React ≥ 18; la v3 (11/10/2026) trae un reproductor propio y ya no depende de lottie-web (los iconos siguen siendo datos Lottie) | 302 | Omitido: solo React y redundante con AnimateIcons; sigue mantenido (v3 en octubre de 2026) |
+
+| # | Habilidad | Fuente | Estrellas (24/12/2026) | Licencia | Stack | Apps Script (HTML puro) | Archivo |
+|---|---|---|---|---|---|---|---|
+| 87 | AnimateIcons: iconos animados para React y para HTML/JS puro | [Avijit07x/animateicons](https://github.com/Avijit07x/animateicons) | 1.599 | MIT | React/Next, Vue, Angular, JavaScript puro y web components | Sí, con `@animateicons/vanilla` desde CDN y la etiqueta `<animate-icons>` | [habilidades/87-animateicons-iconos-animados.md](habilidades/87-animateicons-iconos-animados.md) |
+| 88 | line-md: iconos SVG animados sin JavaScript + recetas propias en SVG/CSS | [cyberalien/line-md](https://github.com/cyberalien/line-md) | 387 | MIT | SVG animado, Iconify, CSS propio | Sí, insertando el SVG o como `<img>` | [habilidades/88-line-md-iconos-svg-animados.md](habilidades/88-line-md-iconos-svg-animados.md) |
+
+**Para Google Apps Script y HTML puro:** **88 line-md** es la más directa (sin JavaScript), y sus recetas propias (campana que vibra una vez, corazón con salto, check dibujado, menú que pasa a X) no necesitan ninguna librería. **87 AnimateIcons** sirve cuando se quieren muchos iconos que reaccionen al hover o al clic.
+
+**Pruebas (24/12/2026):** las recetas propias de la habilidad 88 y la carga desde CDN de AnimateIcons (`@animateicons/vanilla@0.2.1`), line-md e Iconify se probaron en Chrome headless, con y sin `prefers-reduced-motion`, sin errores de consola. La versión `svg/` de line-md no respeta por sí sola el movimiento reducido; la habilidad explica cómo resolverlo.
+
 ## Licencias
 
 La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything2explainer (15)** figuran con licencia "Other", y **remotion-dev/skills (03)** no declara licencia. Estos archivos son resúmenes y adaptaciones en español con enlace y crédito al original, no copias de su código. Este repositorio es público; esas cuatro licencias conviene tenerlas presentes.
@@ -594,6 +626,8 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **3D interactivo para sitios web (86):** `gmidave/ai-motion-studio` es MIT. Las herramientas que ese kit recomienda instalar tienen licencias propias, algunas restringidas (LYGIA, gaussian-splatting de Inria, Hunyuan3D-2, Fish Speech, Remotion); la habilidad 86 usa solo Three.js (MIT) y model-viewer (Apache-2.0). `lemomo-ai/lemo-opuscar`, omitido, tiene el código en MIT pero la documentación en CC BY-NC 4.0. El archivo 86 es una guía propia en español con código de ejemplo propio.
 
+**Iconos animados (87-88):** los 8 repositorios del post son MIT, salvo **itshover (Apache-2.0)**. **AnimateIcons (87)** usa formas de Lucide (ISC) y Hugeicons (MIT) y publica sus avisos de terceros. **pqoqubbw/icons**, omitido, permite uso comercial de los componentes pero no redistribuir ni revender sus tutoriales y demos. **heroicons-animated**, omitido, es MIT en su parte gratuita pero tiene una versión Pro de pago. Los archivos 87 y 88 son guías propias en español con código de ejemplo propio.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
@@ -608,3 +642,4 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 - `habilidades/62-…` a `habilidades/69-…` — botones y micro-interacciones UI (post 6 de @edgrows).
 - `habilidades/70-…` a `habilidades/72-…` — shaders, flujo de diseño y referencias SaaS (post 7 de @0xjackkk).
 - `habilidades/86-hero-3d-interactivo-web.md` — 3D interactivo para sitios web (post 8 de @yapaydunyaIar).
+- `habilidades/87-…` a `habilidades/88-…` — iconos animados (post 9 de @awe0_io).
