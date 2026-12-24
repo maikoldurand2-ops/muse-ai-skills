@@ -1,11 +1,12 @@
-# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 2 de motion design de interfaces
+# Habilidades para Muse AI: 20 de motion design + 6 de diseño de interfaces + 3 de motion design de interfaces
 
-Este repositorio reúne **28 habilidades** adaptadas al español para **Muse AI**, extraídas de cuatro posts de X:
+Este repositorio reúne **29 habilidades** adaptadas al español para **Muse AI**, extraídas de cinco posts de X:
 
 - **Post 1 (01-20): motion design.** https://x.com/iskunzhenbai/status/2135292004678697401
 - **Post 2 (21-26): normas de diseño de interfaces de 6 grandes empresas (layout, espaciado y cuadrículas).** https://x.com/iskunzhenbai/status/2135316918789902608
 - **Post 3 (27): skill D3motion actualizada de @heyyashd, para animaciones e interacciones de interfaz.** https://x.com/heyyashd/status/2135433003686121796
 - **Post 4 (28): diseño y microinteracciones de la app financiera mintday, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135068718527119649
+- **Post 5 (29): app dental y microinteracciones clínicas de reservas y seguimiento, del video de @UxDamini_.** https://x.com/UxDamini_/status/2135593313197863301
 
 
 Adaptadas al español para que Maiko las use directamente en **Muse AI**. Cada archivo tiene: qué hace, qué incluye el repositorio original, requisitos, flujo de trabajo, reglas de calidad, instrucciones de uso en Muse AI, un **bloque de activación listo para copiar y pegar**, ejemplos y crédito.
@@ -296,6 +297,36 @@ No es un duplicado. Se relaciona con **27 D3motion** (criterio de movimiento en 
 |---|---|---|---|---|---|
 | 28 | Mintday UI: microinteracciones | Sistema visual pastel de la app mintday y 4 microinteracciones: scrubbing de gráficos de barras, bottom sheet con profundidad, transición hero de tarjeta a detalle y confirmación con contadores rodantes y barras segmentadas. | [Post de @UxDamini_](https://x.com/UxDamini_/status/2135068718527119649) | Sin licencia declarada (análisis propio del video) | [habilidades/28-mintday-ui-microinteracciones.md](habilidades/28-mintday-ui-microinteracciones.md) |
 
+## Post 5: app dental y microinteracciones clínicas (@UxDamini_)
+
+Publicado el 23/12/2026 a la 01:28 (hora de São Paulo): https://x.com/UxDamini_/status/2135593313197863301
+
+### Qué dice el post (traducción fiel del inglés)
+
+> "¿Miedo al dentista? Ya no. 🦷 Esta app hace que reservar y gestionar las visitas al dentista sea completamente libre de estrés. Interfaz limpia, cero confusión y total tranquilidad."
+
+El post trae un solo video cuadrado de 32 s (original 1440 x 1440, 60 fps) con una app de clínica dental, mostrada en dos teléfonos lado a lado. No enlaza repositorio, archivo ni lista de habilidades. Por eso la habilidad 29 es un **análisis propio** del diseño y las animaciones del video, no una skill publicada por la autora. Métricas al leerlo: ~13,5 mil impresiones, 192 likes, 160 guardados, 11 respuestas, 18 reposts.
+
+### Qué se observa en el video
+
+- Sistema visual claro: fondo gris muy claro (medido entre `#F7F9F8` y `#F8FAF9`), tarjetas blancas muy redondeadas, botones pill oscuros (`#192730`–`#1D2830`), verde lima claro para selecciones y confirmaciones, degradado azul claro en los encabezados destacados y barra inferior flotante tipo pill.
+- Inicio con saludo, hero azul "28 teeth mapped / My dental map" con molar 3D, próxima visita "✓ Confirmed" y registros.
+- Mapa circular de 28 dientes: al recorrerlo se resalta el diente seleccionado en verde y cambian la lectura central (número y cuadrante) y la tarjeta "Selected tooth".
+- Radiografías con lupa circular que sigue el cursor, 4 miniaturas y slider de zoom de 2.0x a 3.1x.
+- Calendario mensual: la tarjeta azul de la cita se expande hasta el encabezado de "My visit".
+- Reagendado: selector de días, horarios en pills, botón "Confirm new time →" que se activa al elegir horario, tarjeta "✓ Visit updated" con confeti, "Done →" y vuelta al calendario actualizado, sincronizado con la tarjeta "Your care team" de mensajes.
+- Chat con el dentista: radiografía adjunta, chip "Next visit?" que sube y se convierte en burbuja verde, indicador de escritura y respuesta con tarjeta de cita.
+
+### Comparación con las 28 anteriores
+
+No es un duplicado. Se relaciona con **28 Mintday UI** (otra app de la misma autora, con transición de tarjeta a detalle y confirmaciones), **27 D3motion** (criterio de movimiento en interfaces) y **21-22** (layout en iOS y Android). La diferencia: la 29 parte de **una app de salud** y reúne seis pantallas y flujos clínicos: mapa dental interactivo, lupa sobre radiografías, reagendado de citas con confirmación y mensajes sincronizados con el equipo. Se agrega como habilidad nueva **29**, en la categoría **Motion design de interfaces**. Las anteriores no se modificaron.
+
+## La habilidad de motion design de interfaces (post 5)
+
+| # | Habilidad | Qué aporta en Muse AI | Fuente original | Licencia | Archivo |
+|---|---|---|---|---|---|
+| 29 | App dental: microinteracciones clínicas | Sistema visual claro de una app dental y 6 pantallas y flujos: home, mapa dental circular con scrubbing, visor de radiografías con lupa, calendario con expansión de la cita, reagendado con confirmación y mensajes con el equipo. | [Post de @UxDamini_](https://x.com/UxDamini_/status/2135593313197863301) | Sin licencia declarada (análisis propio del video) | [habilidades/29-dental-app-ui-microinteracciones.md](habilidades/29-dental-app-ui-microinteracciones.md) |
+
 ## Cómo usarlas en Muse AI
 
 1. Abre la habilidad que necesites en `habilidades/`.
@@ -325,12 +356,13 @@ Si Muse AI permite instrucciones permanentes, de proyecto o "skills" propias, se
 - **Paneles de administración y sistemas internos:** 26 Ant Design (24 columnas), 22 Material Design 3 (list-detail).
 - **Widgets, microinteracciones y demos de producto con cursor:** 27 D3motion, junto con 07 UI Transitions.
 - **Microinteracciones de apps móviles (gráficos interactivos, hojas, transición de tarjeta a detalle, confirmaciones):** 28 Mintday UI, junto con 27 D3motion y 21 o 22 para el layout.
-- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06, 07, 27 o 28 para el movimiento.
+- **Apps de salud, clínicas dentales, reservas médicas y seguimiento de pacientes:** 29 App dental, junto con 28 Mintday UI, 27 D3motion y 21 o 22 para el layout.
+- **Combinar:** para una interfaz animada, usar 21-26 para el layout y 04, 06, 07, 27, 28 o 29 para el movimiento.
 
 ## Prompt maestro: índice de habilidades para Muse AI
 
 ```text
-Tienes disponibles 28 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26) y 2 de motion design de interfaces (27-28). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
+Tienes disponibles 29 habilidades: 20 de motion design (01-20), 6 de diseño de interfaces (21-26) y 3 de motion design de interfaces (27-29). Cuando te pida un video, animación, página o interfaz, elige la más adecuada, dime cuál elegiste y por qué, y sigue su flujo y reglas de calidad. Pregúntame formato, duración, marca y textos antes de empezar un video, o pantalla, plataforma y anchos antes de trabajar una interfaz. Revisa el resultado antes de darlo por terminado (fotogramas en video; cambios y capturas en interfaces). Respóndeme en español.
 
 01 Cinetic Studio — videos de lanzamiento dirigidos (guion, música, revisión del máster)
 02 HyperFrames — escribir HTML y renderizar MP4
@@ -364,6 +396,7 @@ Diseño de interfaces:
 Motion design de interfaces:
 27 D3motion (versión actualizada) — widgets, interacciones y demos con cursor naturales
 28 Mintday UI — sistema visual pastel y microinteracciones de app financiera (scrubbing, bottom sheet, hero, confirmaciones)
+29 App dental — sistema visual claro y microinteracciones clínicas (mapa dental, lupa de radiografías, calendario, reagendado, mensajes)
 ```
 
 ## Licencias
@@ -376,6 +409,8 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 
 **Post 4 (28):** el video de @UxDamini_ no declara licencia y el diseño de la app mintday pertenece a su autora. El archivo 28 es un análisis propio en español del diseño y las animaciones del video, con enlace al post; el video no se incluye en el repositorio.
 
+**Post 5 (29):** el video de la app dental de @UxDamini_ no declara licencia y el diseño de la app pertenece a su autora. El archivo 29 es un análisis propio en español del diseño y las animaciones del video, con enlace al post; el video no se incluye en el repositorio.
+
 ## Contenido de la carpeta
 
 - `README.md` — este resumen.
@@ -383,3 +418,4 @@ La mayoría son MIT o Apache-2.0. **transitions.dev (07), Popost (16) y anything
 - `habilidades/21-…` a `habilidades/26-…` — habilidades de diseño de interfaces (post 2).
 - `habilidades/27-d3motion-updated.md` — habilidad de motion design de interfaces (post 3).
 - `habilidades/28-mintday-ui-microinteracciones.md` — habilidad de motion design de interfaces (post 4).
+- `habilidades/29-dental-app-ui-microinteracciones.md` — habilidad de motion design de interfaces (post 5).
